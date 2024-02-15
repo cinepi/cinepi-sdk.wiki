@@ -25,7 +25,7 @@ pi@cinepi:~/cinepi-raw $
 ```
 *This shows use that the cinepi-raw is currently referencing the branch `cinepi-sdk-001` and that it is coming from the official cinepi account via the origin url: `https://github.com/cinepi/cinepi-raw.git`*
 
-Let's say you want to start modifying / editing the source within `cinepi-raw` and you want to maintain / track those changes for either your own purposes or to help contribute to the repository as a whole. This is how it can be done: 
+Let's say you want to start modifying / editing the source within `cinepi-raw` and you want to maintain / track those changes for either your own purposes or to help contribute to the official main repository as a whole. This is how it can be done: 
 
 
 ### Forking
